@@ -11,7 +11,7 @@ go straight to disk — no browser file APIs, no build step, no bundled frontend
 
 This repo is an early work in progress. The earlier Theia-based attempt
 (`wiki-theia`) is shelved; the mock that preceded it lives on in
-[wiki-desktop-experiment](https://github.com/wazootech/wiki-desktop-experiment).
+[wiki-desktop-experiment](https://github.com/wazootech-archive/wiki-desktop-experiment).
 
 ## Requirements
 
