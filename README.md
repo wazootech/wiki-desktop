@@ -1012,3 +1012,6 @@ web view.
 Wire the [`wiki` CLI](https://github.com/wazootech/wiki) engine in behind the
 editor (`check`, `lint`, `render`, `query`) so the app validates and renders a
 vault rather than only editing its files.
+
+A bigger, parked idea is in
+[`docs/ambient-senses-vision.md`](docs/ambient-senses-vision.md).
